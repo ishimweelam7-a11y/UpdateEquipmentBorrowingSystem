@@ -1,0 +1,10 @@
+{
+  "description": "Manage ICT lab equipment borrowing, returns, and overdue items with role-based portals, account registration, and date-filtered administrator reports.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
